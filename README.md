@@ -1,5 +1,5 @@
 # LTI 1.3 Advantage Demo Tool
-This code consists an example tool that utilize the library LTI 1.3 PHP library.
+This example tool uses the LTI 1.3 PHP library.
 
 # Running The Example Code
 
@@ -7,10 +7,9 @@ This code consists an example tool that utilize the library LTI 1.3 PHP library.
 The example is all written in PHP, and it also contains a docker compose file for easy setup if you have docker installed.
 
 ### Registration and Deployment
-First thing you will need is to configure your registration and deployment in the example code's fake registrations database.
+The bundled example platform and tool are already registered with each other. To try them together, skip to [Running in Docker](#running-in-docker).
 
-This can be found in the example tool's code at `db/configs/local.json`.
-To configure your registration add a JSON object into a `db/configs/local.json` file in the following format. You can find an example of a registered tool in the `db/configs/example.json` file.
+To connect a different platform, create `src/db/configs/local.json` from the repository root and add a registration in the format below. See [the bundled registration](src/db/configs/example.json) for an example.
 
 ```javascript
 {
